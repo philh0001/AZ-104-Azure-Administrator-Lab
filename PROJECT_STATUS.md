@@ -41,4 +41,4 @@ NAT Gateway, Load Balancer, gateway transit, VM scale sets, application availabi
 
 Further App Service/container revision and practice-assessment work remain learning plans. The owner-supplied `az104-nsg.bicep` and both parameter files have now been confirmed. Comparing the remaining recovered network-stack template and transcribed PowerShell extension script with any original downloads is still required before their provenance can be upgraded.
 
-No new lab, deployment or chargeable test is required to use this portfolio documentation. AZ-104 certification remains in progress; the exam is booked for 16 October 2026.
+No new lab, deployment or chargeable test is required to use this portfolio documentation. I passed the AZ-104 exam on 14 December 2026.

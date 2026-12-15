@@ -4,7 +4,7 @@ This repository is a written walkthrough of my personal Microsoft Azure learning
 
 - **Author:** Philip Hope
 - **Context:** Personal learning environment — not workplace or production experience
-- **Certification:** AZ-104 preparation in progress; exam booked for **16 October 2026**
+- **Certification:** AZ-104 (Azure Administrator Associate) passed on **14 December 2026**
 
 ## Lab at a glance
 
@@ -39,7 +39,7 @@ This is a conceptual map of the recorded exercises, not a current-state inventor
 
 ## Why I undertook this project
 
-I built the lab to understand how Azure administrative controls work together and to practise diagnosing configuration problems from evidence rather than guesswork. The work supports my development towards an Information Security Officer role, particularly in access control, governance, auditability, controlled change, troubleshooting and recovery awareness.
+I built the lab to understand how Azure administrative controls work together and to practise diagnosing configuration problems from evidence rather than guesswork. The work supports my development towards a cyber security role, particularly in access control, governance, auditability, controlled change, troubleshooting and recovery awareness.
 
 The practical work had already taken place when I prepared this documentation. This repository is therefore a historical record, not a verified inventory of resources that are currently running. It is also not a production baseline, an organisation-wide implementation or a claim of workplace experience.
 
@@ -90,7 +90,7 @@ The project demonstrates practical learning in least-privilege access, policy en
 - **Reviewed rather than executed:** VM restore, disk replacement and File Recovery workflows.
 - **Planned or theory-only:** further App Service/container revision, NAT Gateway, Load Balancer, gateway transit, VM scale sets and broader resilience scenarios.
 
-AZ-104 remains in progress. I have not described myself as certified or as having passed the exam.
+I passed the AZ-104 exam on 14 December 2026.
 
 ## Publication note
 
